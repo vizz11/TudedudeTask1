@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Laundry  WebSite</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+  .thumbnails { display: flex; margin-top: 10px; justify-content:space-evenly; }
+  .thumb { width: 100px; cursor: pointer; border: 2px solid transparent; }
+  .thumb.active, .thumb:hover { border-color: #000; }
+</style>
+
+   </head>
+  <body>
+<div class="navbar">
+  <a href="#" class="logo">Thala <span style="color: purple;">7.</span></a>
+        <button class="hamburger-btn" id="menuBtn"  aria-label="Toggle menu"
+    aria-expanded="false"
+    aria-controls="menu-list" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="menu-list" id="menuList">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="">Services</a></li>
+      <li><a href="">Contact</a></li>
+    </ul>
+<script>
+  const mybtn = document.getElementById("menuBtn");
+const mymenu = document.getElementById("menuList");
+mybtn.addEventListener("click", () => {
+mymenu.classList.toggle("menu-listh");
+   mymenu.classList.toggle("menu-list");
+     
+});
+</script>
+   <form class="search-form" role="search">
+ 
+  <input
+    id="site-search"
+    class="search-input"
+    type="search"
+    placeholder="Search..."
+    aria-label="Search"
+  />
+ <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ03GVxr4HnkoUo2aaFf3bqb-0fuDTEp78hEuNgNzX_XA&s=10" height='20' width="20"></div>
+</form>
+  <button onclick="window.location.href='shoppingcart.html';"  class="kart"><span><svg width="20px" height="20px" viewBox="0 0 1024 1024" fill='grey' xmlns="http://www.w3.org/2000/svg" class="icon">
+  <path d="M832 312H696v-16c0-101.6-82.4-184-184-184s-184 82.4-184 184v16H192c-17.7 0-32 14.3-32 32v536c0 17.7 14.3 32 32 32h640c17.7 0 32-14.3 32-32V344c0-17.7-14.3-32-32-32zm-208 0H400v-16c0-61.9 50.1-112 112-112s112 50.1 112 112v16z"/></span><span>3</span></button>
+  <div class="avatar"><img class="usricon" src="https://live.staticflickr.com/1814/43928626341_713dd3fc9d_n.jpg"/></div> 
+</div>
+
+  <div style=" margin-left: 3rem;">Home > Thala for a reason > Seven by Ms.Dhoni shoes</div>
+<div class="productcontent">
+<div class="product">
+<div class="pltside">
+<img id="main-image" src="asset/product1.png" width="500" height="500"/>
+
+</div>
+<div class="prtside">
+   <h1>Seven By M.S.Dhoni Women's Hongun Multi-Color Running Shoes</h1>
+        <p>Engineered for durability and styled for versatility, our footwear is built to withstand the demands of everyday life. Each pair undergoes a rigorous multi-point inspection, combining breathable fabrics, shock-absorbing midsoles, and slip-resistant outsoles.</p>
+        <div class="prot"><div class='prpe'>1220 <img src="https://cdn-icons-png.flaticon.com/256/25/25473.png" height="16" width="16"></div><span style="padding: 1rem;"><div style="color:red; ">Save 50% </div><p style="color:grey;">inclusive all tax</p></span></div>
+        <div><span><select>
+          <option value="1" selected>1</option>
+           <option value="2">2</option>
+            <option value="3">3</option>
+             <option value="4">4</option>
+              <option value="5">5</option>
+
+        </select></span>
+        <button class="orgbtn"><span><svg width="12px" height="12px" viewBox="0 0 1024 1024" fill='white' xmlns="http://www.w3.org/2000/svg" class="icon">
+  <path d="M832 312H696v-16c0-101.6-82.4-184-184-184s-184 82.4-184 184v16H192c-17.7 0-32 14.3-32 32v536c0 17.7 14.3 32 32 32h640c17.7 0 32-14.3 32-32V344c0-17.7-14.3-32-32-32zm-208 0H400v-16c0-61.9 50.1-112 112-112s112 50.1 112 112v16z"/>
+</svg></span> Add Cart</button>
+      </div>
+</div>
+
+</div>
+<div class="thumbnails">
+    <img class="thumb active" src="asset/product1.png" data-large="asset/product1.png" alt="Variant 1">
+    <img class="thumb" src="asset/product2.png" data-large="asset/product2.png" alt="Variant 2">
+    <img class="thumb" src="asset/product3.png" data-large="asset/product3.png" alt="Variant 3">
+     <img class="thumb" src="asset/product4.png" data-large="asset/product4.png" alt="Variant 4">
+  </div>
+
+
+</div>
+<div class="footer">
+  <div class="halign"><div><img src="asset/chat_icon.png" height="50" width="50"></div><div><h1>2K +</h1> Reviews</div></div>
+    <div class="halign"><img src="https://cdn-icons-png.flaticon.com/512/33/33887.png" height="50" width="50"><div><h1>30K+</h1>  <p>Views</p></div></div>
+  <div class="halign"><img src="https://www.iconpacks.net/icons/2/free-quality-icon-3601-thumb.png" height="50" width="50"><div><h1>High </h1><p>Quality</p></div></div>
+    <div class="halign"><img src="https://cdn-icons-png.flaticon.com/512/6716/6716131.png" height="50" width="50"><div><div><h1>4.5/5</h1><p>Rating</p></div></div>
+</div>
+</div>
+  <script>
+  const mainImage = document.getElementById('main-image');
+  const thumbs = document.querySelectorAll('.thumb');
+
+  thumbs.forEach(thumb => {
+    thumb.addEventListener('mouseenter', function() {
+      // Swap main image source
+      mainImage.src = this.getAttribute('data-large');
+
+      // Update active border styling
+      thumbs.forEach(t => t.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+</script>
+
+
+<script>
+  const element = document.getElementById('menuList');
+  const mobileQuery = window.matchMedia('(max-width: 768px)');
+
+  function handleScreenChange(e) {
+    if (e.matches) {
+      // Switch to mobile class
+      element.classList.replace('menu-list', 'menu-listh');
+    } else {
+      // Revert to desktop class
+      element.classList.replace('menu-listh', 'menu-list');
+    }
+  }
+
+  // Run on initial page load
+  handleScreenChange(mobileQuery);
+
+  // Listen for screen resize or orientation changes
+  mobileQuery.addEventListener('change', handleScreenChange);
+</script>
+  </body>
+</html>

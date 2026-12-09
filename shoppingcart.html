@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Laundry  WebSite</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   </head>
+  <body>
+<div class="navbar">
+  <a href="#" class="logo">Thala <span style="color: purple;">7.</span></a>
+        <button class="hamburger-btn" id="menuBtn"  aria-label="Toggle menu"
+    aria-expanded="false"
+    aria-controls="menu-list" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="menu-list" id="menuList">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="product.html">Product</a></li>
+      <li><a href="">Services</a></li>
+      <li><a href="">Contact</a></li>
+    </ul>
+<script>
+  const mybtn = document.getElementById("menuBtn");
+const mymenu = document.getElementById("menuList");
+mybtn.addEventListener("click", () => {
+mymenu.classList.toggle("menu-listh");
+   mymenu.classList.toggle("menu-list");
+     
+});
+</script>
+ <form class="search-form" role="search">
+ 
+  <input
+    id="site-search"
+    class="search-input"
+    type="search"
+    placeholder="Search..."
+    aria-label="Search"
+  />
+ <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ03GVxr4HnkoUo2aaFf3bqb-0fuDTEp78hEuNgNzX_XA&s=10" height='20' width="20"></div>
+</form>
+  <button onclick="window.location.href='shoppingcart.html';" class="kart"><span><svg width="20px" height="20px" viewBox="0 0 1024 1024" fill='grey' xmlns="http://www.w3.org/2000/svg" class="icon">
+  <path d="M832 312H696v-16c0-101.6-82.4-184-184-184s-184 82.4-184 184v16H192c-17.7 0-32 14.3-32 32v536c0 17.7 14.3 32 32 32h640c17.7 0 32-14.3 32-32V344c0-17.7-14.3-32-32-32zm-208 0H400v-16c0-61.9 50.1-112 112-112s112 50.1 112 112v16z"/></span><span >3</span></button>
+  <div class="avatar"><img class="usricon" src="https://live.staticflickr.com/1814/43928626341_713dd3fc9d_n.jpg"/></div>
+</div>
+ <h1 style="margin-left: 3rem;">Shopping Cart</h1>
+<div class="shopkart">
+ 
+  <div class="kittycorner">
+<div class="skltside">
+
+ <div class="div-row sheader ">
+    <div class="div-cell">No</div>
+    <div class="div-celld">Description</div>
+    <div class="div-cell">Quantity</div>
+     <div class="div-cell">Price</div>
+     <div class="div-cell">Remove</div>
+
+  </div>
+  <hr/>
+     <div class="div-table">
+ 
+  <div class="div-row">
+    <div class="div-cell">01</div>
+    <div class="div-celld">Dhoni 7 Shoes Brown</div>
+    <div class="div-cell">- 2 +</div>
+    <div class="div-cell">499</div>
+    <div class="div-cell"><img src="https://cdn-icons-png.flaticon.com/512/9068/9068678.png" height="15" width="15"/></div>
+  </div>
+  <div class="div-row">
+    <div class="div-cell ">02</div>
+    <div class="div-celld ">Dhoni 7 Shoes Blue</div>
+    <div class="div-cell">- 1 +</div>
+    <div class="div-cell">299</div>
+    <div class="div-cell"><img src="https://cdn-icons-png.flaticon.com/512/9068/9068678.png" height="15" width="15"/></div>
+  </div>
+  <div class="div-row">
+    <div class="div-cell">03</div>
+    <div class="div-celld">Dhoni 7 Shoes Green</div>
+    <div class="div-cell">- 1 +</div>
+    <div class="div-cell">299</div>
+    <div class="div-cell"><img src="https://cdn-icons-png.flaticon.com/512/9068/9068678.png" height="15" width="15"/></div>
+  </div>
+  
+</div>
+
+</div>
+<div class="skrtside">
+  <div class="stotal">
+  <div style="font-weight: bold; padding: 10px; ">Enter Coupon Code</div>
+  <div class="drow"><div><input type="text" class="forminp" placeholder="coupon" /></div><div>
+    <button class="prpbtn">Apply coupon</button></div></div>
+    <div class="drow"><div>SubTotals</div><div>1596</div></div>
+    <div class="drow"><div>Taxs(if applicable)</div><div>0</div></div>
+    <div class="drow"><div>Discount</div><div>100</div></div>
+    <div class="drow"><div>Total</div><div>1496</div></div>
+    </div>
+    <div style="text-align: center;"><div><button class="orgbtn" style="width:90%; margin-top: 1rem;">Pay Now 1496</button></div>
+     <div><img src="https://cdn.iconscout.com/icon/free/png-256/free-razorpay-logo-icon-svg-download-png-1399875.png?f=webp" height="70" width="100"></div></div>
+  </div>
+ 
+</div>
+<button style="border:1 solid grey; font-size: 1rem; font-weight: 600; padding: 1rem; margin-left: 1rem;"> Continue Shopping>> </button><button onclick="window.location.href='checkout.html';" style="border:1 solid grey; font-size: 1rem; font-weight: 600; padding: 1rem; margin-left: 1rem;"> Checkout</button></div>
+</div>
+<div class="footer">
+  <div class="halign"><div><img src="asset/chat_icon.png" height="50" width="50"></div><div><h1>2K +</h1> Reviews</div></div>
+    <div class="halign"><img src="https://cdn-icons-png.flaticon.com/512/33/33887.png" height="50" width="50"><div><h1>30K+</h1>  <p>Views</p></div></div>
+  <div class="halign"><img src="https://www.iconpacks.net/icons/2/free-quality-icon-3601-thumb.png" height="50" width="50"><div><h1>High </h1><p>Quality</p></div></div>
+    <div class="halign"><img src="https://cdn-icons-png.flaticon.com/512/6716/6716131.png" height="50" width="50"><div><div><h1>4.5/5</h1><p>Rating</p></div></div>
+</div>
+</div>
+<script>
+  const element = document.getElementById('menuList');
+  const mobileQuery = window.matchMedia('(max-width: 768px)');
+
+  function handleScreenChange(e) {
+    if (e.matches) {
+      // Switch to mobile class
+      element.classList.replace('menu-list', 'menu-listh');
+    } else {
+      // Revert to desktop class
+      element.classList.replace('menu-listh', 'menu-list');
+    }
+  }
+
+  // Run on initial page load
+  handleScreenChange(mobileQuery);
+
+  // Listen for screen resize or orientation changes
+  mobileQuery.addEventListener('change', handleScreenChange);
+</script>
+  </body>
+</html>
